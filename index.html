@@ -34,6 +34,59 @@
         <div class="trust-item">✓ 5-Star Rated</div>
         <div class="trust-item">✓ Local & Family-Owned</div>
       </section>
+
+      <section id="quote" class="quote-section">
+        <h2>Get Your Free Quote</h2>
+        <p>
+          Fill out the form below and we'll get back to you within 24 hours.
+        </p>
+
+        <!-- Netlify Forms: The 'netlify' attribute is the magic part -->
+        <form name="quote" netlify>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required />
+          </div>
+
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option value="gutter-cleaning">Gutter Cleaning</option>
+              <option value="gutter-repair">Gutter Repair</option>
+              <option value="downspout-fix">Downspout Fix</option>
+              <option value="roof-repair">Roof Repair</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="zip">Service Area / Zip Code</label>
+            <input type="text" id="zip" name="zip" required />
+          </div>
+
+          <div class="form-group">
+            <label for="urgency">Urgency</label>
+            <select id="urgency" name="urgency">
+              <option value="asap">As soon as possible</option>
+              <option value="this-week">This week</option>
+              <option value="planning">Just looking / Planning ahead</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="description">Description of Issue</label>
+            <textarea id="description" name="description" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Send Request</button>
+        </form>
+      </section>
     </main>
   </body>
 </html>
