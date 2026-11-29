@@ -1,8 +1,27 @@
+/* Accessibility: Skip Link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #000;
+  color: #fff;
+  padding: 8px;
+  z-index: 100;
+  transition: top 0.2s;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Accessibility: High Contrast & Focus */
 body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
   line-height: 1.6;
+  color: #000; /* Black text on white background */
+  background: #fff;
 }
 
 header {
@@ -12,6 +31,20 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+nav a {
+  color: #fff; /* White text on dark background */
+  text-decoration: none;
+  margin-left: 1rem;
+  font-weight: bold;
+}
+
+/* The "Focus" State - Crucial for Keyboard Users */
+nav a:focus,
+.btn-primary:focus {
+  outline: 3px solid #ff0; /* Bright yellow outline */
+  outline-offset: 2px;
 }
 
 .hero {
@@ -27,6 +60,7 @@ header {
   text-decoration: none;
   border-radius: 5px;
   font-weight: bold;
+  display: inline-block;
 }
 
 .trust-bar {
